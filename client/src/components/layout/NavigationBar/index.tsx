@@ -16,6 +16,7 @@ import iconInterfaceMenu from "@assets/img/interface/menu.svg";
 import iconIconsAnalysis from "@assets/img/icons/analysis.png";
 import iconIconsArchive from "@assets/img/icons/archive.png";
 import iconIconsNews from "@assets/img/icons/news.png";
+import iconIconsPremium from "@assets/img/icons/enginepremium.png";
 import iconKofi from "@assets/img/kofi.svg";
 import iconInterfaceSettings from "@assets/img/interface/settings.svg";
 import iconInterfaceSignin from "@assets/img/interface/sign_in.svg";
@@ -70,6 +71,13 @@ function NavigationBar() {
                     url="/news"
                 >
                     {t("sidebar.news")}
+                </HoverDropdown>
+
+                <HoverDropdown
+                    icon={iconIconsPremium}
+                    url="/premium"
+                >
+                    {t("sidebar.premium")}
                 </HoverDropdown>
             </div>
         </div>

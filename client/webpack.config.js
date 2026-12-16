@@ -14,6 +14,7 @@ module.exports = {
         analysis: "./src/apps/features/analysis/index.tsx",
         archive: "./src/apps/features/archive/index.tsx",
         news: "./src/apps/features/news/index.tsx",
+        premium: "./src/apps/features/premium/index.tsx",
 
         signin: "./src/apps/account/signin/index.tsx",
         resetPassword: "./src/apps/account/resetPassword/index.tsx",

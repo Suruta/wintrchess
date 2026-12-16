@@ -12,6 +12,7 @@ import iconInterfaceClose from "@assets/img/interface/close.svg";
 import iconIconsAnalysis from "@assets/img/icons/analysis.png";
 import iconIconsArchive from "@assets/img/icons/archive.png";
 import iconIconsNews from "@assets/img/icons/news.png";
+import iconIconsPremium from "@assets/img/icons/enginepremium.png";
 import iconIconsSettings from "@assets/img/icons/settings.png";
 
 function Sidebar({ style, onClose }: SidebarProps) {
@@ -61,6 +62,14 @@ function Sidebar({ style, onClose }: SidebarProps) {
                     style={{ width: "100%" }}
                 >
                     {t("sidebar.news")}
+                </SidebarTab>
+
+                <SidebarTab
+                    url="/premium"
+                    icon={iconIconsPremium}
+                    style={{ width: "100%" }}
+                >
+                    {t("sidebar.premium")}
                 </SidebarTab>
             </div>
 

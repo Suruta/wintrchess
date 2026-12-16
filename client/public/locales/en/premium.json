@@ -1,0 +1,17 @@
+{
+    "title": "Premium",
+    "description": "Support WintrChess and unlock more features.",
+    "year": "year",
+    "perMonth": "only ${{price}} per month",
+    "subscribe": "Subscribe",
+    "notice": "Payments aren't connected yet. This is a demo page, nothing was charged.",
+    "plans": {
+        "yearly": { "name": "Yearly" }
+    },
+    "features": {
+        "engine": "Stronger cloud engine analysis",
+        "archive": "Bigger game archive",
+        "noAds": "No advertisements",
+        "support": "Support the development"
+    }
+}
