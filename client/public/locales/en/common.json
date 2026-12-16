@@ -25,7 +25,8 @@
     "sidebar": {
         "analysis": "Analysis",
         "archive": "Archive",
-        "news": "News"
+        "news": "News",
+        "premium": "Premium"
     },
     "footer": {
         "privacySettings": "Privacy Settings",

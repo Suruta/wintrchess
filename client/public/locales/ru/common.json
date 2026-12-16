@@ -16,7 +16,8 @@
     "sidebar": {
         "analysis": "Анализ",
         "archive": "Архивировать",
-        "news": "Новости"
+        "news": "Новости",
+        "premium": "Премиум"
     },
     "confirmDialog": {
         "yes": "Да",

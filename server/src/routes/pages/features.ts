@@ -13,5 +13,6 @@ router.get("/archive",
 );
 
 router.get("/news*", appRouter("features/news.html"));
+router.get("/premium", appRouter("features/premium.html"));
 
 export default router;
